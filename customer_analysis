@@ -1,0 +1,64 @@
+# Customer Credit Risk & LTV Analysis (Power BI)
+
+## Project Overview
+This project focuses on analyzing customer credit behavior, demographics, and financial activity to support credit risk assessment, customer segmentation, and targeted promotional strategies. An interactive Power BI dashboard was developed to provide actionable insights for business and strategy teams.
+
+---
+
+## Business Objectives
+- Analyze customer income, balances, credit utilization, and payment delays
+- Understand how credit behavior varies across age groups and credit mixes
+- Identify potential loan customers based on inquiry patterns
+- Calculate Lifetime Value (LTV) to support promotion and offer strategies
+- Provide management-level insights for credit and marketing decisions
+
+---
+
+## Key Analysis Performed
+- **KPI Analysis:** Average annual income, monthly balance, payment delays, and credit utilization
+- **Age-Based Cohort Analysis:** Credit limit changes, loan demand, and payment behavior across age groups
+- **Credit Mix Analysis:** Frequency of payment behaviors across different credit categories
+- **Customer Segmentation:** Identification of high-potential customers based on inquiry activity
+- **LTV Modeling:** Custom LTV calculation using income, credit score, investment, and balance metrics
+- **Promotion Mapping:** Automated offer recommendations based on LTV thresholds
+
+---
+
+## Tools & Technologies
+- Power BI
+- DAX (Measures & Calculated Columns)
+- Data Modeling
+- Business Analytics & Visualization
+
+---
+
+## Key DAX Logic
+- Age group segmentation using conditional logic
+- Credit score mapping (Good / Standard / Bad)
+- LTV calculation using weighted financial metrics
+- Dynamic promotion assignment based on LTV ranges
+
+---
+
+## Dashboard Highlights
+- Executive KPI summary with slicers
+- Age vs credit limit analysis
+- Credit score distribution by age group
+- LTV-based promotion recommendations
+- Loan type distribution and credit card ownership trends
+
+---
+
+## Business Impact
+The dashboard enables stakeholders to:
+- Identify high-value and low-risk customer segments
+- Tailor credit products and promotions by age group
+- Improve decision-making around loans, offers, and customer targeting
+
+---
+
+## Author
+**Subhro Sarkar**  
+Data & Product Analyst  
+[LinkedIn](https://www.linkedin.com/in/subhrosarkar369)  
+[GitHub](https://github.com/subhro2369)
